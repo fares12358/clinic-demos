@@ -9,7 +9,7 @@
   var L = function (k) { return window.I18N[lang][k]; };
   var BOOK = window.BOOK;
   var state = { step: 1, svc: null, doc: null, day: null, slot: null };
-  var OPEN = 8 * 60 + 30, CLOSE = 21 * 60 + 30;
+  var OPEN = 9 * 60, CLOSE = 21 * 60;
 
   /* ---------- Riyadh time, whatever the visitor's zone ---------- */
   function riyadhNow() {
@@ -66,20 +66,31 @@
     box.appendChild(option('doc', 'any', L('anyDoc'), state.doc === 'any'));
     list.forEach(function (d) { box.appendChild(option('doc', d.id, L('d_' + d.id), state.doc === d.id)); });
   }
+  /* dentists whose hours count: the chosen one, else everyone who offers the service; none listed means clinic hours */
+  function pool() {
+    var one = BOOK.doctors.filter(function (d) { return d.id === state.doc; });
+    return one.length ? one : BOOK.doctors.filter(function (d) { return d.sv.indexOf(state.svc) > -1; });
+  }
   function slotsFor(off) {
-    var n = riyadhNow(), out = [];
-    for (var m = 9 * 60; m <= CLOSE - 30; m += 60) out.push({ m: m, past: off === 0 && m <= n.min + 30 });
+    var n = riyadhNow(), wd = new Date(Date.UTC(n.y, n.m, n.d + off)).getUTCDay(), list = pool(), shifts = [], seen = {}, out = [];
+    if (!list.length) { if (wd !== 5) shifts = [[OPEN, CLOSE]]; }
+    else list.forEach(function (d) { if (d.days.indexOf(wd) > -1) shifts = shifts.concat(d.shifts); });
+    shifts.forEach(function (s) { for (var m = s[0]; m + 30 <= s[1]; m += 60) seen[m] = true; });
+    Object.keys(seen).map(Number).sort(function (a, b) { return a - b; })
+      .forEach(function (m) { out.push({ m: m, past: off === 0 && m <= n.min + 30 }); });
     return out;
   }
   function dayList() {
     var n = riyadhNow(), out = [];
-    for (var off = 0; out.length < 8; off++) {
-      var d = new Date(Date.UTC(n.y, n.m, n.d + off));
-      if (d.getUTCDay() === 5) continue;
-      out.push({ off: off, date: d, full: slotsFor(off).every(function (s) { return s.past; }) });
+    for (var off = 0; out.length < 8 && off < 30; off++) {
+      var slots = slotsFor(off);
+      if (!slots.length) continue;
+      out.push({ off: off, date: new Date(Date.UTC(n.y, n.m, n.d + off)), full: slots.every(function (s) { return s.past; }) });
     }
     return out;
   }
+  /* a new service or dentist changes the free times */
+  function resetTime() { state.day = null; state.slot = null; renderDays(); renderSlots(); }
   function loc() { return lang === 'ar' ? 'ar-SA-u-ca-gregory-nu-latn' : 'en-GB'; }
   function dayName(d) {
     var w = d.off === 0 ? L('today') : d.off === 1 ? L('tomorrow') : d.date.toLocaleDateString(loc(), { weekday: 'long', timeZone: 'UTC' });
@@ -132,8 +143,8 @@
   }
   $('#bookForm').addEventListener('change', function (e) {
     var t = e.target;
-    if (t.name === 'svc') { state.svc = t.value; err('e1'); renderDocs(); }
-    if (t.name === 'doc') { state.doc = t.value; err('e2'); }
+    if (t.name === 'svc') { state.svc = t.value; err('e1'); renderDocs(); resetTime(); }
+    if (t.name === 'doc') { state.doc = t.value; err('e2'); resetTime(); }
     if (t.name === 'day') { state.day = +t.value; state.slot = null; renderSlots(); }
     if (t.name === 'slot') { state.slot = +t.value; err('e3'); }
     show(state.step);
@@ -165,7 +176,7 @@
     a.addEventListener('click', function () {
       ensureForm(); state.svc = a.dataset.pick;
       $('input[name=svc][value="' + state.svc + '"]').checked = true;
-      err('e1'); renderDocs(); show(2);
+      state.doc = null; err('e1'); renderDocs(); resetTime(); show(2);
     });
   });
   $$('[data-doc]').forEach(function (a) {
@@ -173,7 +184,7 @@
       ensureForm();
       var d = BOOK.doctors.filter(function (x) { return x.id === a.dataset.doc; })[0];
       if (!state.svc || d.sv.indexOf(state.svc) < 0) { state.svc = d.sv[0]; $('input[name=svc][value="' + state.svc + '"]').checked = true; }
-      state.doc = d.id; err('e1'); err('e2'); renderDocs(); show(3);
+      state.doc = d.id; err('e1'); err('e2'); renderDocs(); resetTime(); show(3);
     });
   });
 
