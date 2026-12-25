@@ -1,0 +1,60 @@
+window.I18N={"ar":{"s_exam":"كشف أطفال وحديثي ولادة","s_grow":"متابعة النمو والتغذية","s_chest":"حساسية الصدر","s_gut":"النزلات المعوية والجفاف","b_masr":"شبرا مصر","b_kheima":"شبرا الخيمة","k1":"حجز تجريبي: مفيش أي بيانات بتتبعت.","k2":"الخدمة","k3":"أنهي عيادة؟","k4":"الميعاد","k5":"بياناتك","k6":"محتاجين إيه؟","k7":"أنهي عيادة؟","k8":"اليوم","k9":"الساعة","k10":"راجعوا واكتبوا بياناتكم","k11":"الاسم","k12":"رقم الموبايل","k13":"رجوع","k14":"ده حجز تجريبي، ومفيش حاجة اتبعتت","k15":"للحجز الفعلي كلموا العيادة على واتساب.","k16":"واتساب العيادة","k17":"من الأول","k18":"د. بيشوي محي","k19":"طب الأطفال","k20":"تخطي للمحتوى","k21":"احجز","k22":"عيادتين","k23":"لأطفالكم","k24":"د. بيشوي محي أيوب، استشاري طب الأطفال وحديثي الولادة","k25":"فاتحين دلوقتي","k26":"مقفولين دلوقتي","k27":"3 – 7 م","k28":"كل يوم ما عدا الجمعة","k29":"144 شارع شبرا، ناصية شارع راتب","k30":"احجز هنا","k31":"فاتحين دلوقتي","k32":"مقفولين دلوقتي","k33":"8 – 11 م","k34":"كل يوم ما عدا الجمعة","k35":"شارع 15 مايو، أعلى صيدلية فريد شوقي","k36":"احجز هنا","k37":"د. بيشوي محي في مكتبه","k38":"الدكتور","k39":"استشاري طب الأطفال وحديثي الولادة.","k40":"د. بيشوي أمام معهد صحة الأم والطفل في صربيا","k41":"معهد حماية صحة الأم والطفل «د. فوكان تشوبيتش» في صربيا، سبتمبر 2026.","k42":"بنتابع إيه","k43":"احجز","k44":"احجز","k45":"احجز","k46":"احجز","k47":"كلام الأهالي","k48":"من 85 تقييم على جوجل","k49":"أشطر دكتور أطفال، محترم وبيهتم بكل تفصيلة على الطفل.","k50":"أفضل دكتور على المستوى المهني والشخصي.","k51":"بيعرف يتعامل مع الأطفال وكل الأطفال بتحبه.","k52":"علاجه فعّال، ومش بيستخدم المضادات الحيوية غير للضرورة.","k53":"أحسن دكتور وأحسن عيادة وأحسن رعاية في عيادة شبرا مصر.","k54":"دكتور شاطر جدًا وعلاجه مختصر.","k55":"كل التقييمات على خرائط جوجل","k56":"احجز كشف","k57":"الخريطة","k58":"عيادة شبرا مصر: 144 شارع شبرا.","k59":"واتساب","k60":"فيسبوك","k61":"اعرض الخريطة","title":"د. بيشوي محي · طبيب أطفال في شبرا مصر وشبرا الخيمة","desc":"استشاري طب الأطفال وحديثي الولادة. عيادتين: شبرا مصر وشبرا الخيمة.","am":"ص","pm":"م","pickDay":"اختاروا اليوم الأول","next":"التالي","confirm":"تأكيد الحجز التجريبي","e1":"اختاروا الخدمة","e2":"اختاروا من القائمة","e3":"اختاروا اليوم والساعة","e4":"اكتبوا الاسم","e5":"اكتبوا رقم موبايل مصري صحيح (11 رقم)","openNow":"فاتحين دلوقتي","closedNow":"مقفولين دلوقتي","mapTitle":"خريطة العيادة"},"en":{"s_exam":"Children and newborn check-up","s_grow":"Growth and nutrition follow-up","s_chest":"Chest allergy","s_gut":"Gastroenteritis and dehydration","b_masr":"Shubra","b_kheima":"Shubra El Kheima","k1":"Demo booking: nothing is sent.","k2":"Service","k3":"Which clinic?","k4":"Time","k5":"Details","k6":"What do you need?","k7":"Which clinic?","k8":"Day","k9":"Time","k10":"Check and add your details","k11":"Name","k12":"Mobile number","k13":"Back","k14":"Demo only, nothing was sent","k15":"To book for real, message the clinic on WhatsApp.","k16":"Clinic WhatsApp","k17":"Start over","k18":"Dr. Bishoy Mohie","k19":"Paediatrics","k20":"Skip to content","k21":"Book","k22":"Two clinics,","k23":"for your children","k24":"Dr. Bishoy Mohie Ayoub, consultant paediatrician and neonatologist","k25":"Open now","k26":"Closed now","k27":"3 – 7 pm","k28":"Daily except Friday","k29":"144 Shubra St., corner of Ratib St.","k30":"Book here","k31":"Open now","k32":"Closed now","k33":"8 – 11 pm","k34":"Daily except Friday","k35":"15 May St., above Farid Shawki pharmacy","k36":"Book here","k37":"Dr. Bishoy Mohie at his desk","k38":"The doctor","k39":"Consultant in paediatrics and neonatology.","k40":"Dr. Bishoy outside the Mother and Child Health Institute in Serbia","k41":"Dr. Vukan Čupić Institute for Mother and Child Health, Serbia, September 2026.","k42":"What we look after","k43":"Book","k44":"Book","k45":"Book","k46":"Book","k47":"From parents","k48":"from 85 Google reviews","k49":"A brilliant paediatrician, respectful and attentive to every detail.","k50":"The best, both professionally and personally.","k51":"He knows how to deal with children, and they all love him.","k52":"His treatment works, and he only uses antibiotics when needed.","k53":"Best doctor, best clinic and best care at the Shubra branch.","k54":"A very skilled doctor who keeps treatment simple.","k55":"All reviews on Google Maps","k56":"Book a visit","k57":"Map","k58":"Shubra clinic: 144 Shubra Street.","k59":"WhatsApp","k60":"Facebook","k61":"Show the map","title":"Dr. Bishoy Mohie · Paediatrician in Shubra and Shubra El Kheima","desc":"Consultant paediatrician and neonatologist with two clinics in Shubra.","am":"AM","pm":"PM","pickDay":"Pick a day first","next":"Next","confirm":"Confirm demo booking","e1":"Choose a service","e2":"Choose one option","e3":"Choose a day and a time","e4":"Enter your name","e5":"Enter a valid Egyptian mobile number (11 digits)","openNow":"Open now","closedNow":"Closed now","mapTitle":"Clinic map"}};window.BOOK={"week":{"0":[[900,1140],[1200,1380]],"1":[[900,1140],[1200,1380]],"2":[[900,1140],[1200,1380]],"3":[[900,1140],[1200,1380]],"4":[[900,1140],[1200,1380]],"6":[[900,1140],[1200,1380]]},"store":"bishoy-lang"};
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+var B=window.BOOK,lang='ar',step=1;try{if(localStorage.getItem(B.store)==='en')lang='en'}catch(e){}
+var L=function(k){return window.I18N[lang][k]};
+function fmt(m){var h=Math.floor(m/60)%24,mm=('0'+m%60).slice(-2);return ((h+11)%12+1)+':'+mm+' '+(h<12?L('am'):L('pm'))}
+function dn(d,o){return d.toLocaleDateString(lang==='ar'?'ar-EG-u-nu-latn':'en-GB',o)}
+function val(n){var c=$('input[name='+n+']:checked');return c?c.value:null}
+function chip(name,value,label,on){var l=document.createElement('label'),i=document.createElement('input'),s=document.createElement('span');l.className='opt';i.type='radio';i.name=name;i.value=value;i.checked=on;s.textContent=label;l.appendChild(i);l.appendChild(s);return l}
+function ranges(d){return B.week[d]||null}
+function days(){var box=$('#days');if(!box)return;var sel=val('day');box.textContent='';var d=new Date(),n=0,i=0;d.setHours(12,0,0,0);
+ while(n<8&&i++<40){d.setDate(d.getDate()+1);if(ranges(d.getDay())){var k=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();box.appendChild(chip('day',k,dn(d,{weekday:'short',day:'numeric',month:'short'}),k===sel));n++}}}
+function date(k){var p=k.split('-');return new Date(+p[0],p[1]-1,+p[2])}
+function slots(){var box=$('#slots');if(!box)return;var sel=val('slot'),day=val('day');box.textContent='';if(!day){var p=document.createElement('p');p.textContent=L('pickDay');box.appendChild(p);return}
+ ranges(date(day).getDay()).forEach(function(r){var gap=r[1]-r[0]>480?60:30;for(var m=r[0];m<r[1];m+=gap)box.appendChild(chip('slot',String(m),fmt(m),String(m)===sel))})}
+function labelOf(n){var c=$('input[name='+n+']:checked');return c?c.nextElementSibling.textContent:''}
+function summary(){var dl=$('#sum');dl.textContent='';var day=val('day');
+ $$('.bk-prog li').slice(0,3).forEach(function(li,i){var a=document.createElement('dt'),b=document.createElement('dd');a.textContent=li.textContent;
+  b.textContent=i===0?labelOf('svc'):i===1?labelOf('who'):(day?dn(date(day),{weekday:'long',day:'numeric',month:'long'})+' · '+fmt(+val('slot')):'');dl.appendChild(a);dl.appendChild(b)})}
+function go(n,focus){step=n;$$('.bk-step').forEach(function(f){f.hidden=+f.dataset.s!==n});$$('.bk-prog li').forEach(function(li,i){li.classList.toggle('on',i<n)});
+ $('#bkBack').hidden=n===1;$('#bkNext').textContent=n===4?L('confirm'):L('next');$('#bkErr').hidden=true;if(n===4)summary();
+ if(focus){var f=$('.bk-step[data-s="'+n+'"] input');if(f)f.focus({preventScroll:true})}}
+function fail(k){var e=$('#bkErr');e.dataset.k=k;e.textContent=L(k);e.hidden=false}
+function reset(){$('#bkForm').hidden=false;$('.bk-prog').hidden=false;$('#bkDone').hidden=true}
+if($('#bkForm')){
+$('#bkForm').addEventListener('submit',function(ev){ev.preventDefault();
+ if(step===1&&!val('svc'))return fail('e1');if(step===2&&!val('who'))return fail('e2');if(step===3&&(!val('day')||!val('slot')))return fail('e3');
+ if(step<4)return go(step+1,true);
+ if($('#bName').value.trim().length<2)return fail('e4');
+ var ph=$('#bPhone').value.replace(/[\s-]/g,'').replace(/[٠-٩]/g,function(c){return c.charCodeAt(0)-1632});
+ if(!/^01[0125][0-9]{8}$/.test(ph))return fail('e5');
+ $('#bkForm').hidden=true;$('.bk-prog').hidden=true;$('#bkDone').hidden=false;$('#bkDone').focus()});
+$('#bkBack').addEventListener('click',function(){go(step-1,true)});
+$('#bkAgain').addEventListener('click',function(){$('#bkForm').reset();reset();slots();go(1,true)});
+$('#days').addEventListener('change',slots);}
+$$('[data-pick]').forEach(function(a){a.addEventListener('click',function(){var i=$('input[name=svc][value="'+a.dataset.pick+'"]');if(i){i.checked=true;reset();go(2)}})});
+$$('[data-who]').forEach(function(a){a.addEventListener('click',function(){var i=$('input[name=who][value="'+a.dataset.who+'"]');if(i){i.checked=true;reset();go(val('svc')?3:1)}})});
+function openState(){var el=$$('[data-open]');if(!el.length)return;var p={};new Intl.DateTimeFormat('en-US',{timeZone:'Africa/Cairo',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+ var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m=+p.hour*60+ +p.minute,o=(B.week[d]||[]).some(function(r){return m>=r[0]&&m<r[1]})||(B.week[(d+6)%7]||[]).some(function(r){return m+1440<r[1]});
+ el.forEach(function(e){e.textContent=L(o?'openNow':'closedNow');e.dataset.state=o?'open':'closed'})}
+$$('[data-map]').forEach(function(btn){btn.addEventListener('click',function(){var box=btn.parentNode;box.dataset.q=btn.dataset.map;loadMap(box)})});
+function loadMap(m){var f=document.createElement('iframe');f.title=L('mapTitle');f.loading='lazy';f.src='https://maps.google.com/maps?q='+m.dataset.q+'&z=16&output=embed&hl='+lang;m.textContent='';m.appendChild(f)}
+function apply(){var h=document.documentElement;h.lang=lang;h.dir=lang==='ar'?'rtl':'ltr';
+ $$('[data-i18n]').forEach(function(e){e.textContent=L(e.dataset.i18n)});
+ $$('[data-i18n-alt]').forEach(function(e){e.alt=L(e.dataset.i18nAlt)});
+ $$('[data-i18n-aria]').forEach(function(e){e.setAttribute('aria-label',L(e.dataset.i18nAria))});
+ document.title=L('title');$('meta[name=description]').content=L('desc');
+ $$('[data-lang]').forEach(function(b){$('span',b).textContent=lang==='ar'?'EN':'عربي';b.setAttribute('aria-label',lang==='ar'?'Switch to English':'التبديل إلى العربية')});
+ if($('#bkForm')){days();slots();go(step);var e=$('#bkErr');if(!e.hidden)e.textContent=L(e.dataset.k)}
+ openState();$$('[data-q]').forEach(loadMap);document.dispatchEvent(new CustomEvent('lang',{detail:lang}))}
+$$('[data-lang]').forEach(function(b){b.addEventListener('click',function(){lang=lang==='ar'?'en':'ar';try{localStorage.setItem(B.store,lang)}catch(e){}
+ if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.startViewTransition(apply);else apply()})});
+var mb=$('#menuBtn'),mn=$('#mnav');if(mb){var menu=function(o){mn.hidden=!o;mb.setAttribute('aria-expanded',String(o))};
+ mb.addEventListener('click',function(){menu(mn.hidden)});$$('a',mn).forEach(function(a){a.addEventListener('click',function(){menu(false)})});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)})}
+apply();
+})();
+(function(){function tick(){var p=new Intl.DateTimeFormat('en-US',{timeZone:'Africa/Cairo',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value});var m=(+o.hour%24)*60+ +o.minute;
+[].forEach.call(document.querySelectorAll('[data-branch]'),function(e){var r=e.dataset.branch.split(',');e.classList.toggle('is-open',o.weekday!=='Fri'&&m>=+r[0]&&m<+r[1])})}tick();setInterval(tick,60000)})();
